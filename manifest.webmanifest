@@ -1,0 +1,24 @@
+{
+  "name": "Code Serve – HTML Live Preview",
+  "short_name": "Code Serve",
+  "description": "Paste or upload HTML, preview websites and games live, and download the file.",
+  "id": "./",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a0a0b",
+  "theme_color": "#ff6a00",
+  "categories": ["developer", "productivity", "utilities"],
+  "icons": [
+    {"src": "images/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "images/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "New project", "url": "./?new=1", "icons": [{"src": "images/icon-192.png", "sizes": "192x192"}]}
+  ],
+  "file_handlers": [
+    {"action": "./", "accept": {"text/html": [".html", ".htm"]}}
+  ]
+}
